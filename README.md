@@ -1,11 +1,11 @@
 <!-- mk-public-catalog-v1 -->
 <p><img src="isotipo.svg" width="64" alt="musuq kancha"></p>
 
-# musuq kancha #2
+# musuq kancha 4.2
 
 **Valor del suelo en Barranco**
 
-Desarrollo experimental · ficha pública
+Desarrollo experimental · documentación pública · acceso pendiente de validación
 
 [Ver ficha oficial](https://musuq-kancha.pages.dev/#/ficha/sistem-lc) · [Colección de instrumentos](https://github.com/laburbanrisk/laburbanrisk)
 
@@ -25,7 +25,9 @@ Prototipo exploratorio; no acredita precisión predictiva ni valor de tasación.
 
 ## Acceso
 
-Esta es la documentación pública del instrumento #2. No contiene el motor, las bases de datos ni credenciales.
+Esta es la documentación pública del instrumento 4.2. No contiene el motor, las bases de datos ni credenciales.
+
+Acceso interactivo pendiente de validación; la documentación no equivale a una aplicación liberada.
 
 ---
 
